@@ -550,13 +550,14 @@ private reporting options.
 
 ## Contact
 
-Subutai is built by **Subutai Labs**.
+Subutai is built by **Subutai Labs**, founded by **Altan Geçer** (also known as Redawen, and
+[Redawenn](https://github.com/Redawenn) on GitHub).
 
 | Purpose | Contact |
 |---|---|
 | Website | [subutailabs.com](https://subutailabs.com) |
 | General inquiries | [contact@subutailabs.com](mailto:contact@subutailabs.com) |
-| Founder | [founder@subutailabs.com](mailto:founder@subutailabs.com) |
+| Founder (Altan Geçer) | [founder@subutailabs.com](mailto:founder@subutailabs.com) |
 | Security reports | [security@subutailabs.com](mailto:security@subutailabs.com) |
 
 For bugs and feature requests, please open a [GitHub issue](https://github.com/Redawenn/subutailabs/issues).
