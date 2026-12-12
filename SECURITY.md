@@ -2,7 +2,7 @@
 
 ## Project status
 
-Subutai is alpha software that has not been security-audited. It is intended to run locally or on a trusted
+Subutai is unfinished, early-stage (pre-alpha) software that has not been security-audited. It is intended to run locally or on a trusted
 network. Please do not expose a Subutai instance to the public internet.
 
 ## Reporting a vulnerability

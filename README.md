@@ -13,14 +13,15 @@ backtest them with a paper broker, and forward-test on live market data, all fro
 ![Python](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?logo=fastapi&logoColor=white)
-![Status](https://img.shields.io/badge/status-alpha%20%C2%B7%20work%20in%20progress-orange)
+![Status](https://img.shields.io/badge/status-pre--alpha%20%C2%B7%20unfinished-red)
 
 </div>
 
 > [!WARNING]
-> **Subutai is unfinished.** It is an alpha-stage project under active development. The core research loop runs
-> end to end on a single machine, but parts of the system are incomplete, interfaces and data formats can change
-> without notice, and it is not ready for production use. See [Project status](#project-status).
+> **Subutai is unfinished and in a very early stage of development (pre-alpha).** Most building blocks exist, but
+> the system does not yet work reliably end to end: expect broken flows, missing pieces and incorrect results.
+> Interfaces, configuration and data formats will change without notice. It is not ready for use; it is shared for
+> reference and collaboration. See [Project status](#project-status).
 
 > [!CAUTION]
 > Subutai is a research tool. It does **not** place real orders and nothing it produces is financial advice.
@@ -51,7 +52,7 @@ backtest them with a paper broker, and forward-test on live market data, all fro
 
 Subutai is a self-hostable platform for researching systematic trading strategies on **Binance USD-M
 perpetual futures**. You describe *what* to test (a time window, a feature set, a labeling rule, a model or a
-rule-based strategy) and Subutai takes care of the rest:
+rule-based strategy) and Subutai is designed to take care of the rest:
 
 1. **Compiles** your definitions into an immutable, hashed run configuration.
 2. **Dispatches** the run to a worker that executes it in an isolated Docker container.
@@ -502,18 +503,26 @@ In PowerShell, set the path first, for example `$env:PYTHONPATH = "../.."`.
 
 ## Project status
 
-**Subutai is not finished.** It is a work in progress and should be treated as alpha software.
+**Subutai is not finished.** It is in a very early stage of development (pre-alpha) and does not yet work
+reliably end to end.
 
-**What works today**
+**What exists today**
 
-- The full research loop on a single machine: datasets → feature sets → label sets → LightGBM or rule-based
-  strategies → paper-broker backtests → analytics and artifacts.
-- Basic, Advanced and Rule-Based launch modes, optimizer campaigns, model insights and live paper-trading sessions.
+- Implementations of the main building blocks: datasets, the visual feature builder, label sets, LightGBM
+  training, rule-based strategies, the paper-broker backtest, optimizer campaigns, analytics views and live
+  paper-trading sessions.
+- Basic, Advanced and Rule-Based launch modes in the UI.
 - Authentication, per-user isolation, plans with usage limits and an admin panel.
+- Unit tests for the backend, engine, worker and market data tools.
+
+These parts have been built and exercised individually, but they have not been stabilized as a whole.
 
 **What is not finished yet**
 
-- **Deployment**: designed and tested for a single machine where the backend and the worker share the same
+- **End-to-end reliability**: the complete research loop (dataset → features → labels → model or strategy →
+  backtest → analytics) does not run reliably yet, and its results have not been validated. Runs may fail or
+  produce incorrect output.
+- **Deployment**: designed for a single machine where the backend and the worker share the same
   database and `artifacts/` directory. Production deployment (reverse proxy, TLS, process supervision,
   multi-host setups) is not provided.
 - **Hardening**: the system has not been security-audited. Run it locally or on a trusted network; do not expose
