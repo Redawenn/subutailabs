@@ -1,0 +1,7 @@
+# Complete local Python environment: backend + worker host + market data tools.
+# The engine Docker image installs only Server2/worker/requirements.txt.
+-r Server1/backend/requirements.txt
+-r Server2/worker/requirements.txt
+
+# Live market data feed (worker host) and market data download tools
+aiohttp

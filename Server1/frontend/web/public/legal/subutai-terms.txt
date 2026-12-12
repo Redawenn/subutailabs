@@ -1,0 +1,6 @@
+﻿Subutai Terms of Service
+Effective date: May 4, 2026
+
+Subutai is a research and backtest control plane. It is not a broker, exchange, investment adviser, or live trading execution venue.
+
+Use of Subutai is subject to authenticated access, backend ownership checks, and responsible handling of generated artifacts. Historical simulation outputs are not guarantees of future performance.

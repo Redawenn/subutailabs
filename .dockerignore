@@ -1,0 +1,4 @@
+# The engine image (Server2/worker/Dockerfile.engine) only copies its requirements file.
+# Source code and market data are mounted at runtime, so keep the build context minimal.
+*
+!Server2/worker/requirements.txt

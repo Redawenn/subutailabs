@@ -1,0 +1,11 @@
+# Backend (FastAPI control plane) runtime dependencies.
+fastapi
+uvicorn
+asyncpg
+nats-py>=2.2
+pydantic>=2
+python-dotenv
+numpy<2.0.0
+pandas<3
+pyarrow
+pyjwt[crypto]

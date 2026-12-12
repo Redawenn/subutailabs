@@ -1,0 +1,9 @@
+# Engine container runtime dependencies (installed by Server2/worker/Dockerfile.engine).
+numpy<2.0.0
+pandas<3
+scipy
+pyarrow
+lightgbm>=4
+scikit-learn
+optuna
+TA-Lib
